@@ -1,5 +1,7 @@
 # Ashvin Kumar | Data Analyst
 
+**[View live portfolio ↗](https://ashvin-kumar-analyst.vercel.app)**
+
 My personal portfolio features four analytics projects, my experience in business development, and my work with Excel, MySQL, Python and Power BI.
 
 ## View locally
